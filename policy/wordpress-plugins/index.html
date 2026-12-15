@@ -232,7 +232,7 @@
         <ul>
           <li>The Plugins can show a short feedback form when you deactivate them. Sending it is optional, and you can deactivate without sending anything.</li>
           <li>If you send feedback, it goes to Techbysh through Google Apps Script and is stored in a Google Sheet that Techbysh manages.</li>
-          <li>Your site URL and admin email are included only if you tick a box asking us to contact you.</li>
+          <li>Your site URL and an administrator email address are included only if you tick a box asking us to contact you.</li>
           <li>Apart from that feedback, the Plugins do not send information to Techbysh.</li>
           <li>Other data the Plugins handle stays on your website, or goes to services you choose to connect, such as an AI provider.</li>
         </ul>
@@ -250,12 +250,12 @@
         <h3>Sending feedback is voluntary</h3>
 
         <p>
-          When an administrator clicks <strong>Deactivate</strong> for one of these Plugins on the WordPress Plugins screen, a short form asks why. You choose what happens next:
+          When an administrator clicks <strong>Deactivate</strong> for one of these Plugins on the WordPress Plugins screen, a short form asks why. Button labels vary slightly between Plugins, but every form gives you the same choices:
         </p>
 
         <ul>
-          <li><strong>Submit &amp; Deactivate</strong> sends your answer, then deactivates the Plugin.</li>
-          <li><strong>Skip &amp; Deactivate</strong> deactivates the Plugin without sending anything.</li>
+          <li><strong>Submitting the form</strong> sends your answer, then deactivates the Plugin.</li>
+          <li><strong>Skipping the feedback</strong> deactivates the Plugin without sending anything.</li>
           <li><strong>Closing the form</strong> (the close button, the Escape key or clicking outside it) keeps the Plugin active and sends nothing.</li>
         </ul>
 
@@ -272,7 +272,7 @@
           <li>Your WordPress version and PHP version</li>
           <li>Your site's language setting</li>
           <li>Whether the site is a WordPress multisite network</li>
-          <li>The name of the active theme</li>
+          <li>The name of the active theme (not collected by TempoGrant – Temporary Login)</li>
         </ul>
 
         <p>
@@ -282,12 +282,17 @@
         <h3>Optional website URL and contact email</h3>
 
         <p>
-          The form has a checkbox labelled <em>"Share my site URL and admin email so you can contact me about this issue."</em> It is unticked by default. Only if you tick it, the submission also includes:
+          The form has a checkbox that lets you share contact details so we can reply about your issue. It is unticked by default. Only if you tick it, the submission also includes:
         </p>
 
         <ul>
           <li>Your website's address (home URL)</li>
-          <li>The site's <strong>Administration Email Address</strong>, as set under Settings &rarr; General in WordPress</li>
+          <li>An email address:
+            <ul>
+              <li>In AI Product Descriptions &amp; SEO Meta for WooCommerce, AI Visibility Control, Compliance Audit Log and WebPressor: the site's <strong>Administration Email Address</strong>, as set under Settings &rarr; General in WordPress.</li>
+              <li>In TempoGrant – Temporary Login (version 1.1.0 and later): the email address of the administrator who is submitting the form, taken from their own WordPress user profile.</li>
+            </ul>
+          </li>
         </ul>
 
         <p>
@@ -326,7 +331,7 @@
         <h3>Retention and deletion</h3>
 
         <ul>
-          <li>Feedback that includes contact information (a website URL and admin email) is deleted within <strong>12 months</strong> of receipt.</li>
+          <li>Feedback that includes contact information (a website URL and email address) is deleted within <strong>12 months</strong> of receipt.</li>
           <li>Feedback without contact information is deleted within <strong>24 months</strong> of receipt.</li>
           <li>You can ask us to delete your feedback at any time by emailing <a href="mailto:info@techbysh.com">info@techbysh.com</a> with the website URL or email address it was sent with or, if you did not share those, the Plugin, the approximate date and what you wrote. We will handle your request within <strong>30 days</strong> and confirm by email.</li>
         </ul>
