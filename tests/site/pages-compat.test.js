@@ -31,6 +31,12 @@ describe('GitHub Pages static compatibility', () => {
         assert.match(html, /trackpit\/privacy_policy\.html/);
     });
 
+    it('links the WordPress plugin privacy policy from the footer on a relative path', () => {
+        assert.match(html, /href="policy\/wordpress-plugins\/"/);
+        assert.equal(/href="\/policy\//.test(html), false);
+        assert.equal(fs.existsSync(path.join(root, 'policy/wordpress-plugins/index.html')), true);
+    });
+
     it('ships the Job Assistant icon as a static file', () => {
         assert.equal(fs.existsSync(path.join(root, 'images/job-assistant.svg')), true);
     });
